@@ -1047,12 +1047,12 @@ function AuthPage({
   return (
     <div className="auth-shell">
       <div className="auth-art">
-  <img
-    src="/jainvaani-auth-banner.png"
-    alt="JainVaani Swadhyay by Navin Jain"
-    className="auth-banner-image"
-  />
-</div>
+        <img
+          src="/jainvaani-logo.png"
+          alt="JainVaani logo"
+          className="auth-logo-image"
+        />
+      </div>
       <div className="auth-panel">
         <div className="auth-top">
           <span>JainVaani</span>
