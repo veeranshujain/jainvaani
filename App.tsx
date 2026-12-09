@@ -1049,8 +1049,8 @@ function AuthPage({
       <div className="auth-art">
         <img
           src="/jainvaani-logo.png"
-          alt="JainVaani"
-          className="auth-logo"
+          alt="JainVaani logo"
+          className="auth-logo-image"
         />
       </div>
       <div className="auth-panel">
